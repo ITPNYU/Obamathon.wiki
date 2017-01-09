@@ -9,5 +9,5 @@ I am working on a medium post which will include links, images, and descriptions
 
 ## Project info:
 * "Obama Wanted to" by Sam Lavigne
-** Link: [https://vimeo.com/198513223](https://vimeo.com/198513223)
-** Description: Audio of every instance of Obama saying the phrase "I want to" in public speeches.
+ * Link: [https://vimeo.com/198513223](https://vimeo.com/198513223)
+ * Description: Audio of every instance of Obama saying the phrase "I want to" in public speeches.
