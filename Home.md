@@ -8,4 +8,6 @@ I am working on a medium post which will include links, images, and descriptions
 * 2-3 sentence description of what it is.
 
 ## Project info:
-* your project and links
+* "Obama Wanted to" by Sam Lavigne
+** Link: [https://vimeo.com/198513223](https://vimeo.com/198513223)
+** Description: Audio of every instance of Obama saying the phrase "I want to" in public speeches.
