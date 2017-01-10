@@ -22,5 +22,5 @@ I am working on a medium post which will include links, images, and descriptions
  * doc: [code](https://github.com/rebleo/obamathon)
 
 * "obamaSmile" by Jamal Combs & Osama Sehgol
- * Link:[https://github.com/osehgol/obamaLikes](https://github.com/osehgol/obamaLikes)
+ * Link: [https://github.com/osehgol/obamaLikes](https://github.com/osehgol/obamaLikes)
  * Description: Smile like Obama and find out what he likes (face-tracking app). 
