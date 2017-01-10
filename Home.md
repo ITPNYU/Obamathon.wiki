@@ -34,3 +34,9 @@ I am working on a medium post which will include links, images, and descriptions
   * Link: [Here](http://www.kgrnbrg.com/obamagottchi/index.html)
   * Slides: [Here](http://www.kgrnbrg.com/obamagottchi/slides/assets/player/KeynoteDHTMLPlayer.html#0)
   * Description: ObamaGotchi is best pocket pet to relive all of President Obama’s tweets from his @Potus account, as well as learn about his approval rating at the time of the tweet. Favorite it, retweet it, and watch your ObamaGotchi grow as his social media presence grew online and admiration grew in our hearts. 
+
+* "First Lady Looper" by Tibor Udvari
+  * [Website / Project](http://firstladylooper.net/)
+  * [Github](https://github.com/TiborUdvari/firstladylooper)
+  * Description: `First lady looper` lets you mix a selection of Michelle Obama Vine snippets into loops.
+  * Resources: [Img1](http://firstladylooper.net/img/carrot.png) [Img2](http://firstladylooper.net/img/smile.png) [A loop vid](http://firstladylooper.net/img/playingWorkingOutGreatMoves.mov)
