@@ -20,3 +20,7 @@ I am working on a medium post which will include links, images, and descriptions
  * Link: [https://rml444.itp.io:8100/index.html](https://rml444.itp.io:8100/index.html)
  * Description: Feel yourself feeling by replacing your face with the 44th POTUS.  
  * doc: [code](https://github.com/rebleo/obamathon)
+
+* "obamaSmile" by Jamal Combs & Osama Sehgol
+ * Link:[https://github.com/osehgol/obamaLikes](https://github.com/osehgol/obamaLikes)
+ * Description: Smile like Obama and find out what he likes (face-tracking app). 
