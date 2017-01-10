@@ -26,6 +26,6 @@ I am working on a medium post which will include links, images, and descriptions
  * Description: Smile like Obama and find out what he likes (face-tracking app).
 
 * "Ask FLOTUS chat bot" by Antonius Wiriadjaja, with help from Sam Ita and Shivanku Kumar.
-* Link 1:[FB Page](https://www.facebook.com/Ask-Flotus-702856046541116/)
-* Link 2:[Video Documentation](https://twitter.com/abot_aday/status/817488790528937984)
-* Description: A chat bot that responds to you with whatever the twitter @FLOTUS account tweeted with the #AskFLOTUS hashtag.
+  * Link 1:[FB Page](https://www.facebook.com/Ask-Flotus-702856046541116/)
+  * Link 2:[Video Documentation](https://twitter.com/abot_aday/status/817488790528937984)
+  * Description: A chat bot that responds to you with whatever the twitter @FLOTUS account tweeted with the #AskFLOTUS hashtag.
