@@ -29,3 +29,8 @@ I am working on a medium post which will include links, images, and descriptions
   * Link 1:[FB Page](https://www.facebook.com/Ask-Flotus-702856046541116/)
   * Link 2:[Video Documentation](https://twitter.com/abot_aday/status/817488790528937984)
   * Description: A chat bot that responds to you with whatever the twitter @FLOTUS account tweeted with the #AskFLOTUS hashtag.
+
+* "ObamaGotchi" by Kyle Greenberg & Rosalie Yu
+  * Link: [Here](http://www.kgrnbrg.com/obamagottchi/index.html)
+  * Slides: [Here](http://www.kgrnbrg.com/obamagottchi/slides/assets/player/KeynoteDHTMLPlayer.html#0)
+  * Description: ObamaGotchi is best pocket pet to relive all of President Obama’s tweets from his @Potus account, as well as learn about his approval rating at the time of the tweet. Favorite it, retweet it, and watch your ObamaGotchi grow as his social media presence grew online and admiration grew in our hearts. 
