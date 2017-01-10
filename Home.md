@@ -19,4 +19,4 @@ I am working on a medium post which will include links, images, and descriptions
 * "Obama Yr Face" by rebecca (marks) leopold
  * Link: [https://rml444.itp.io:8100/index.html](https://rml444.itp.io:8100/index.html)
  * Description: Feel yourself feeling by replacing your face with the 44th POTUS.  
- * WebDoc: [code](https://github.com/rebleo/obamathon)
+ * doc: [code](https://github.com/rebleo/obamathon)
