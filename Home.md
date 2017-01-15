@@ -40,3 +40,4 @@ I am working on a medium post which will include links, images, and descriptions
   * [Github](https://github.com/TiborUdvari/firstladylooper)
   * Description: `First lady looper` lets you mix a selection of Michelle Obama Vine snippets into loops.
   * Resources: [Img1](http://firstladylooper.net/img/carrot.png) [Img2](http://firstladylooper.net/img/smile.png) [A loop vid](http://firstladylooper.net/img/playingWorkingOutGreatMoves.mov)
+  * Videos on Vimeo [Loop1](https://vimeo.com/199490343), [Loop2](https://vimeo.com/199490487)
